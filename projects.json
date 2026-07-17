@@ -13,7 +13,36 @@
         "link": "",
         "tags": ["Flask", "Python","Bootstrap","HTML"]
     },
-        
+    
+
+    {
+        "id": "audio",
+        "filter" : "uni",
+        "title": "Intenstiy Audio Game",
+        "subtitle": "FPS built using Raylib and FMOD",
+        "description": "A basic FPS where players have to fend off enemies by teleporting between two zones and destroying spawners before they lose too many lives.<br>For this project Raylib was used as underlying framework, to control the rendering, input, and game logic, however FMOD was implemented to control all audio. <br>As such a custom Audio Manager class was built to allow use of the FMOD Studio API and its associated functions. The manager was built in a way to allow for easy expansion of the project in the future, by dynamically loading and assigning keys to different audio tracks, this meant I could avoid hard-coding each SFX or music track in the game.",
+        "features":"",
+        "progress": "Complete ✓",
+        "image": "",
+        "videoLink": "https://www.youtube.com/embed/iuXXfnf7Ayk",
+        "downloadLink": "https://essith.itch.io/dynamic-music-game",
+        "tags": ["C++", "Raylib", "FMOD"]  
+    },
+            
+    {
+        "id": "dx11",
+        "filter" : "uni",
+        "title": "DirectX 11 River Scene",
+        "subtitle": "",
+        "description": "Direct X11 scene created as university coursework. The scene features a Gerstner wave simulation as well as a controllable riverbed alongside multiple light types and shadows.",
+        "features":" <ul><p><u>Features</u></p><li>Gerstner wave simulation</li><li>Customisable river terrain</li><li>Dynamic and static tessellation</li><li>Bloom with compute shader</li><li>Directional, spot, and point lights</li><li>Depth map shadows</li><li>Model loading</li><li>Blinn-Phong specular highlights</li></ul>",
+        "progress": "Complete ✓",
+        "image": "images/dx11.gif",
+        "videoLink": "https://www.youtube.com/embed/pZnsJxjVMNE?si=8R_Z2l0GpmEzFf_U",
+        "downloadLink": "https://essith.itch.io/direct-x11-scene",
+        "tags": ["C++", "DX11", "Git"]  
+    },
+
     {
         "id": "plague",
         "filter" : "personal",
@@ -131,34 +160,8 @@
         "videoLink": "https://www.youtube.com/embed/k6q-h3krJl8?si=6OgDBTFXp16qc0CA",
         "downloadLink": "https://essith.itch.io/dbm-lightning-generation",
         "tags": ["C++", "Raylib", "GPU Multithreading"]  
-    },
-
-    {
-        "id": "dx11",
-        "filter" : "uni",
-        "title": "DirectX 11 River Scene",
-        "subtitle": "",
-        "description": "Direct X11 scene created as university coursework. The scene features a Gerstner wave simulation as well as a controllable riverbed alongside multiple light types and shadows.",
-        "features":" <ul><p><u>Features</u></p><li>Gerstner wave simulation</li><li>Customisable river terrain</li><li>Dynamic and static tessellation</li><li>Bloom with compute shader</li><li>Directional, spot, and point lights</li><li>Depth map shadows</li><li>Model loading</li><li>Blinn-Phong specular highlights</li></ul>",
-        "progress": "Complete ✓",
-        "image": "images/dx11.gif",
-        "videoLink": "https://www.youtube.com/embed/pZnsJxjVMNE?si=8R_Z2l0GpmEzFf_U",
-        "downloadLink": "https://essith.itch.io/direct-x11-scene",
-        "tags": ["C++", "DX11", "Git"]  
-    },
-
-    {
-        "id": "audio",
-        "filter" : "uni",
-        "title": "Intenstiy Audio Game",
-        "subtitle": "More Info Coming Soon!",
-        "description": "More Info Coming Soon!",
-        "features":"",
-        "progress": "Complete ✓",
-        "image": "",
-        "videoLink": "https://www.youtube.com/embed/iuXXfnf7Ayk",
-        "downloadLink": "https://essith.itch.io/dynamic-music-game",
-        "tags": ["C++", "Raylib", "FMOD"]  
     }
+
+
 
 ]
